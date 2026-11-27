@@ -5,19 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>About Us | Darjeeling Prime Cab Services</title>
   <link rel="stylesheet" href="css/style.css" />
-  <link rel="icon" href="images/logo.jpg" type="image/jpeg" />
+  <link rel="icon" href="images/logo.png" type="image/png" />
 </head>
 <body>
   <header class="header">
     <div class="header-inner">
       <a href="index.html" class="logo">
-        <img src="images/logo.jpg" alt="Darjeeling Prime Cab" />
+        <img src="images/logo.png" alt="Darjeeling Prime Cab" />
         <div class="logo-text">Darjeeling Prime<span>Cab Services</span></div>
       </a>
       <nav class="nav">
         <a href="index.html">Home</a>
-        <a href="fleet.html">Fleet</a>
-        <a href="services.html">Services</a>
+        <a href="index.html#fleet">Fleet</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#hotels">Hotels</a>
         <a href="about.html" class="active">About</a>
         <a href="contact.html">Contact</a>
         <a href="index.html#book" class="btn btn-primary">Book Now</a>
@@ -35,7 +36,7 @@
 
   <section class="section">
     <div class="section-inner" style="max-width:800px;">
-      <h2 style="color:var(--primary-dark);margin-bottom:1rem;">Who We Are</h2>
+      <h2 style="color:var(--black);margin-bottom:1rem;">Who We Are</h2>
       <p style="margin-bottom:1.5rem;color:var(--gray-600);">
         Darjeeling Prime Cab Services is a trusted local taxi operator based in the heart of the Queen of Hills. 
         We specialize in safe, affordable and professional cab services across Darjeeling, Kalimpong, Dooars and the wider North Bengal region.
@@ -45,11 +46,11 @@
         Whether you are a tourist catching the Tiger Hill sunrise, a family heading to Dooars, or a corporate traveler needing punctual airport transfers — we are here for you.
       </p>
 
-      <h2 style="color:var(--primary-dark);margin:2rem 0 1rem;">Our Promise</h2>
+      <h2 style="color:var(--black);margin:2rem 0 1rem;">Our Promise</h2>
       <div class="why-grid" style="margin-top:1.5rem;">
         <div class="why-card">
           <div class="why-icon">💰</div>
-          <h3>Cheapest</h3>
+          <h3>Affordable</h3>
           <p>Transparent fixed fares. No hidden charges, no last-minute surprises.</p>
         </div>
         <div class="why-card">
@@ -62,9 +63,14 @@
           <h3>Professional</h3>
           <p>Experienced local drivers who know the hills, the weather and the best routes.</p>
         </div>
+        <div class="why-card">
+          <div class="why-icon">🏔️</div>
+          <h3>Local</h3>
+          <p>Local hill expertise — our drivers live and work in these mountains</p>
+        </div>
       </div>
 
-      <h2 style="color:var(--primary-dark);margin:2.5rem 0 1rem;">Why Travelers Choose Us</h2>
+      <h2 style="color:var(--black);margin:2.5rem 0 1rem;">Why Travelers Choose Us</h2>
       <ul style="color:var(--gray-600);line-height:1.9;padding-left:1.2rem;">
         <li>✅ Local hill expertise — our drivers live and work in these mountains</li>
         <li>✅ Clean AC vehicles suitable for long scenic journeys</li>
@@ -83,18 +89,54 @@
     </div>
   </section>
 
-  <footer class="footer">
+    <footer class="footer">
     <div class="footer-grid">
-      <div class="footer-brand"><img src="images/logo.jpg" alt="Logo" /><p>Your trusted partner in the hills.</p></div>
-      <div><h4>Links</h4><ul><li><a href="index.html">Home</a></li><li><a href="contact.html">Contact</a></li></ul></div>
-      <div><h4>Phone</h4><ul><li>+91 97330 12345</li></ul></div>
-      <div><h4>Base</h4><ul><li>Darjeeling, West Bengal</li></ul></div>
+      <div class="footer-brand">
+        <img src="images/logo.png" alt="Darjeeling Prime Cab" />
+        <p>Your trusted cab partner in Darjeeling, Kalimpong, Dooars & North Bengal. Safe rides, best prices, always on time.</p>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#fleet">Fleet</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="index.html#hotels">Hotels</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="index.html#services">Airport Transfer</a></li>
+          <li><a href="index.html#services">Local Sightseeing</a></li>
+          <li><a href="index.html#services">Outstation Trips</a></li>
+          <li><a href="index.html#services">Corporate Travel</a></li>
+        </ul>
+      </div>
+            <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>📞 +91 90076 56555 / +91 99327 00831</li>
+          <li style="display:flex;align-items:center;gap:0.4rem;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#25D366" width="16" height="16" style="flex-shrink:0;"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            +91 90076 56555
+          </li>
+          <li style="display:flex;align-items:center;gap:0.4rem;">✉️ <span>info@darjeelingprimecab.com</span></li>
+          <li>📍 Darjeeling, West Bengal</li>
+        </ul>
+      </div>
     </div>
-    <div class="footer-bottom"><p>© 2026 Darjeeling Prime Cab Services</p></div>
+    <div class="footer-bottom">
+      <p>© 2026 Darjeeling Prime Cab Services. All rights reserved. | Affordable & Safest Cabs in North Bengal</p>
+    </div>
   </footer>
-  <div class="float-btns">
-    <a href="https://wa.me/919733012345" class="float-btn float-whatsapp" target="_blank">💬</a>
-    <a href="tel:+919733012345" class="float-btn float-call">📞</a>
+    <div class="float-btns">
+    <a href="https://wa.me/919007656555" class="float-btn float-whatsapp" target="_blank" title="WhatsApp">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+    <a href="tel:+919932700831" class="float-btn float-call" title="Call">📞</a>
   </div>
   <script src="js/main.js"></script>
 </body>

@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Darjeeling Prime Cab Services - Cheapest & Safest cabs in Darjeeling, Kalimpong, Dooars & North Bengal. Professional drivers, transparent fares, 24×7." />
-  <title>Darjeeling Prime Cab Services | Cheapest & Safest Cabs in North Bengal</title>
+  <meta name="description" content="Darjeeling Prime Cab Services - Affordable & Safest cabs in Darjeeling, Kalimpong, Dooars & North Bengal. Professional drivers, transparent fares, 24×7." />
+  <title>Darjeeling Prime Cab Services | Affordable & Safest Cabs in North Bengal</title>
   <link rel="stylesheet" href="css/style.css" />
-  <link rel="icon" href="images/logo.jpg" type="image/jpeg" />
+  <link rel="icon" href="images/logo.png" type="image/png" />
 </head>
 <body>
   <!-- Header -->
   <header class="header">
     <div class="header-inner">
       <a href="index.html" class="logo">
-        <img src="images/logo.jpg" alt="Darjeeling Prime Cab Services" />
+        <img src="images/logo.png" alt="Darjeeling Prime Cab Services" />
         <div class="logo-text">
           Darjeeling Prime
           <span>Cab Services</span>
@@ -21,8 +21,9 @@
       </a>
       <nav class="nav">
         <a href="index.html" class="active">Home</a>
-        <a href="fleet.html">Fleet</a>
-        <a href="services.html">Services</a>
+        <a href="index.html#fleet">Fleet</a>
+        <a href="index.html#services">Services</a>
+        <a href="index.html#hotels">Hotels</a>
         <a href="about.html">About</a>
         <a href="contact.html">Contact</a>
         <a href="#book" class="btn btn-primary">Book Now</a>
@@ -35,18 +36,18 @@
   <section class="hero" id="book">
     <div class="hero-inner">
       <div class="hero-content">
-        <h1>Cheapest & Safest Cabs in Darjeeling, Kalimpong & Dooars</h1>
+        <h1>Your Trusted Cab Service in Darjeeling, Kalimpong & Dooars</h1>
         <p>Professional local drivers • Transparent fares • Clean vehicles • 24×7 service across North Bengal hills.</p>
         <div class="trust-badges">
           <div class="trust-badge">🛡️ Safest</div>
-          <div class="trust-badge">💰 Cheapest</div>
+          <div class="trust-badge">💰 Affordable</div>
           <div class="trust-badge">👨‍✈️ Professional Drivers</div>
           <div class="trust-badge">🕐 24×7 Available</div>
         </div>
       </div>
 
       <div class="booking-card">
-        <h3>⚡ Instant Fare Estimator</h3>
+        <h3>📋 Plan Your Tour</h3>
         <form id="fare-form">
           <div class="form-group">
             <label for="pickup">Pickup Location</label>
@@ -59,10 +60,11 @@
           <div class="form-group">
             <label for="vehicle">Vehicle Type</label>
             <select id="vehicle">
-              <option value="economy">Economy Hatchback (from ₹1,499)</option>
-              <option value="sedan" selected>Sedan (from ₹1,999)</option>
-              <option value="suv">SUV Innova / Ertiga (from ₹2,799)</option>
-              <option value="tempo">Tempo Traveller (from ₹4,999)</option>
+              <option value="economy">Hatchback (WagonR / Similar) (from ₹3,000)</option>
+              <option value="sedan" selected>Sedan (Dzire / Etios) (from ₹3,500)</option>
+              <option value="suv">SUV (Innova / Ertiga) (from ₹4,500)</option>
+              <option value="sumo">Sumo / Bolero (from ₹4,000)</option>
+              <option value="tempo">Cruiser / Traveller (from ₹5,000)</option>
             </select>
           </div>
           <div class="form-group">
@@ -70,17 +72,24 @@
             <select id="trip-type">
               <option value="oneway">One Way</option>
               <option value="round">Round Trip</option>
-              <option value="hourly">Hourly / Local</option>
+              <option value="fulltour">Full Tour</option>
             </select>
+          </div>
+          <div class="form-group">
+            <label for="start-date">Start Date</label>
+            <input type="date" id="start-date" required />
+          </div>
+          <div class="form-group">
+            <label for="end-date">End Date</label>
+            <input type="date" id="end-date" required />
           </div>
           <div id="fare-result" class="fare-result">
             <div class="price" id="fare-price">₹0</div>
             <div id="fare-note" style="font-size:0.85rem;margin-top:0.4rem;"></div>
           </div>
           <div class="form-actions">
-            <!-- <button type="submit" class="btn btn-primary">Get Estimated Fare</button> -->
-            <a href="https://wa.me/919733012345?text=Hi%20Darjeeling%20Prime%20Cab!%20I%20want%20to%20book%20a%20cab." class="btn btn-whatsapp" target="_blank">💬 Book via WhatsApp</a>
-            <a href="tel:+919733012345" class="btn btn-call">📞 Call Now</a>
+            <a href="#" id="whatsapp-book" class="btn btn-whatsapp" target="_blank">💬 Book via WhatsApp</a>
+            <a href="tel:+919007656555" class="btn btn-call">📞 Call Now</a>
           </div>
         </form>
       </div>
@@ -97,7 +106,7 @@
       <div class="why-grid">
         <div class="why-card">
           <div class="why-icon">💰</div>
-          <h3>Cheapest Fares</h3>
+          <h3>Affordable Fares</h3>
           <p>Transparent fixed prices. No surge, no hidden charges. Best rates guaranteed in the hills.</p>
         </div>
         <div class="why-card">
@@ -128,15 +137,15 @@
       </div>
       <div class="fleet-grid">
         <div class="fleet-card">
-          <img src="images/economy.jpg" alt="Economy Hatchback" />
+          <img src="images/economy.jpg" alt="Hatchback" />
           <div class="fleet-body">
-            <h3>Economy Hatchback</h3>
+            <h3>Hatchback (WagonR / Similar)</h3>
             <div class="fleet-meta">
               <span>👥 4 Pax</span>
               <span>🧳 2 Bags</span>
             </div>
-            <div class="fleet-price">₹1,499 <span>onwards</span></div>
-            <a href="#" class="btn btn-primary" data-book="Economy Hatchback" style="width:100%;">Book Now</a>
+            <div class="fleet-price">₹3,000 <span>onwards</span></div>
+            <a href="#" class="btn btn-primary" data-book="Hatchback (WagonR / Similar)" style="width:100%;">Book Now</a>
           </div>
         </div>
         <div class="fleet-card">
@@ -147,37 +156,49 @@
               <span>👥 4 Pax</span>
               <span>🧳 3 Bags</span>
             </div>
-            <div class="fleet-price">₹1,999 <span>onwards</span></div>
-            <a href="#" class="btn btn-primary" data-book="Sedan" style="width:100%;">Book Now</a>
+            <div class="fleet-price">₹3,500 <span>onwards</span></div>
+            <a href="#" class="btn btn-primary" data-book="Sedan (Dzire / Etios)" style="width:100%;">Book Now</a>
           </div>
         </div>
         <div class="fleet-card">
-          <img src="images/suv.jpg" alt="Innova Crysta" />
+          <img src="images/suv.jpg" alt="SUV" />
           <div class="fleet-body">
-            <h3>SUV (Innova Crysta)</h3>
+            <h3>SUV (Innova / Ertiga)</h3>
             <div class="fleet-meta">
               <span>👥 6-7 Pax</span>
               <span>🧳 4 Bags</span>
             </div>
-            <div class="fleet-price">₹2,799 <span>onwards</span></div>
-            <a href="#" class="btn btn-primary" data-book="Innova Crysta SUV" style="width:100%;">Book Now</a>
+            <div class="fleet-price">₹4,500 <span>onwards</span></div>
+            <a href="#" class="btn btn-primary" data-book="SUV (Innova / Ertiga)" style="width:100%;">Book Now</a>
           </div>
         </div>
         <div class="fleet-card">
-          <img src="images/tempo.jpg" alt="Tempo Traveller" />
+          <img src="images/sumo.png" alt="Sumo / Bolero" />
           <div class="fleet-body">
-            <h3>Tempo Traveller</h3>
+            <h3>Sumo / Bolero</h3>
+            <div class="fleet-meta">
+              <span>👥 7-9 Pax</span>
+              <span>🧳 5-6 Bags</span>
+            </div>
+            <div class="fleet-price">₹4,000 <span>onwards</span></div>
+            <a href="#" class="btn btn-primary" data-book="Sumo / Bolero" style="width:100%;">Book Now</a>
+          </div>
+        </div>
+        <div class="fleet-card">
+          <img src="images/tempo.jpg" alt="Cruiser / Traveller" />
+          <div class="fleet-body">
+            <h3>Cruiser / Traveller</h3>
             <div class="fleet-meta">
               <span>👥 12-14 Pax</span>
               <span>🧳 8 Bags</span>
             </div>
-            <div class="fleet-price">₹4,999 <span>onwards</span></div>
-            <a href="#" class="btn btn-primary" data-book="Tempo Traveller" style="width:100%;">Book Now</a>
+            <div class="fleet-price">₹5,000 <span>onwards</span></div>
+            <a href="#" class="btn btn-primary" data-book="Cruiser / Traveller" style="width:100%;">Book Now</a>
           </div>
         </div>
       </div>
       <div class="text-center mt-2">
-        <a href="fleet.html" class="btn btn-outline">View Full Fleet Details →</a>
+        <a href="index.html#fleet" class="btn btn-outline">View Full Fleet Details →</a>
       </div>
     </div>
   </section>
@@ -193,48 +214,48 @@
         <div class="service-card">
           <div class="service-icon">✈️</div>
           <div>
-            <h3>Airport & Railway Transfers</h3>
-            <p>Bagdogra (IXB) & NJP to Darjeeling, Kalimpong, Gangtok & Dooars. Flight tracking included.</p>
+            <h3>Airport, Railway and Bus Station Transfers</h3>
+            <p>Bagdogra (IXB), NJP and Siliguri to Darjeeling, Kalimpong, Gangtok & Dooars.</p>
           </div>
         </div>
         <div class="service-card">
           <div class="service-icon">🏔️</div>
           <div>
             <h3>Local Sightseeing</h3>
-            <p>Tiger Hill sunrise, Batasia Loop, Tea Gardens, 7-point & full day tours with flexible stops.</p>
+            <p>Local sightseeing at your favourite destinations Darjeeling, Kalimpong and Dooars.</p>
           </div>
         </div>
         <div class="service-card">
-          <div class="service-icon">🚗</div>
+          <div class="service-icon">🗺️</div>
           <div>
-            <h3>Outstation Trips</h3>
-            <p>Darjeeling ↔ Gangtok, Kalimpong, Siliguri, Dooars, Mirik, Pelling & more.</p>
+            <h3>Offbeat Destinations</h3>
+            <p>Pickup, drop and sightseeing at any offbeat destination in North Bengal.</p>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">👥</div>
+          <div>
+            <h3>Group & Tempo Traveller</h3>
+            <p>12–14 seater Tempo Travellers perfect for large families, group tours.</p>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-icon">💍</div>
+          <div>
+            <h3>Wedding & Events</h3>
+            <p>Decorated cars and multi-vehicle fleets for weddings and events.</p>
           </div>
         </div>
         <div class="service-card">
           <div class="service-icon">💼</div>
           <div>
-            <h3>Corporate & Wedding</h3>
-            <p>Professional chauffeurs for business travel, events and decorated wedding cars.</p>
-          </div>
-        </div>
-        <div class="service-card">
-          <div class="service-icon">⏱️</div>
-          <div>
-            <h3>Hourly Rental</h3>
-            <p>Flexible hourly packages for local shopping, meetings or leisurely exploration.</p>
-          </div>
-        </div>
-        <div class="service-card">
-          <div class="service-icon">🌿</div>
-          <div>
-            <h3>Dooars Safari Cabs</h3>
-            <p>Specialized vehicles for wildlife sanctuaries and tea estate circuits in Dooars.</p>
+            <h3>Corporate Travel</h3>
+            <p>Professional chauffeurs for business travel, conferences and executive travel.</p>
           </div>
         </div>
       </div>
       <div class="text-center mt-2">
-        <a href="services.html" class="btn btn-outline">Explore All Services →</a>
+        <a href="index.html#services" class="btn btn-outline">Explore All Services →</a>
       </div>
     </div>
   </section>
@@ -247,29 +268,161 @@
         <p>Reliable cab service across North Bengal hills and beyond.</p>
       </div>
       <div class="areas-grid">
-        <div class="area-card">
+        <div class="area-card" style="background-image: url('images/area-darjeeling.jpg');">
           <h3>Darjeeling</h3>
           <p>Local + Outstation</p>
         </div>
-        <div class="area-card">
+        <div class="area-card" style="background-image: url('images/area-kalimpong.jpg');">
           <h3>Kalimpong</h3>
           <p>Transfers & Tours</p>
         </div>
-        <div class="area-card">
+        <div class="area-card" style="background-image: url('images/area-dooars.jpg');">
           <h3>Dooars</h3>
           <p>Safari & Tea Estates</p>
         </div>
-        <div class="area-card">
+        <div class="area-card" style="background-image: url('images/area-siliguri.jpg');">
           <h3>Siliguri / NJP</h3>
           <p>Railway Hub</p>
         </div>
-        <div class="area-card">
+        <div class="area-card" style="background-image: url('images/area-bagdogra.jpg');">
           <h3>Bagdogra Airport</h3>
           <p>24×7 Pickups</p>
         </div>
-        <div class="area-card">
-          <h3>Gangtok</h3>
-          <p>Sikkim Transfers</p>
+        <div class="area-card" style="background-image: url('images/area-lepchajagat.jpg');">
+          <h3>Lepchajagat</h3>
+          <p>Pine Forests</p>
+        </div>
+        <div class="area-card" style="background-image: url('images/area-sittong.jpg');">
+          <h3>Sittong</h3>
+          <p>Orange Gardens</p>
+        </div>
+        <div class="area-card" style="background-image: url('images/area-lava.jpg');">
+          <h3>Lava / Lolegaon</h3>
+          <p>Offbeat Destinations</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="hotels">
+    <div class="section-inner">
+      <div class="section-header">
+        <h2>Our Hotels and Homestays</h2>
+        <p>Comfortable stays across Darjeeling and nearby hill destinations.</p>
+      </div>
+      <div class="hotels-grid">
+        <!-- Hotel Nesstara -->
+        <div class="hotel-card" data-carousel>
+          <div class="hotel-carousel">
+            <img src="images/hotels/nesstara/couple-3.jpeg" alt="Hotel Nesstara" class="active">
+            <img src="images/hotels/nesstara/family-2.jpeg" alt="Hotel Nesstara">
+            <img src="images/hotels/nesstara/four-bedded-4.jpeg" alt="Hotel Nesstara">
+            <img src="images/hotels/nesstara/view-2.jpeg" alt="Hotel Nesstara">
+          <div class="carousel-btns">
+            <button class="carousel-prev" aria-label="Previous">‹</button>
+            <button class="carousel-next" aria-label="Next">›</button>
+          </div>
+          </div>
+          <div class="hotel-body">
+            <h3>Hotel Nesstara Darjeeling</h3>
+            <p>Comfortable stay in the heart of Darjeeling.</p>
+          </div>
+          
+        </div>
+
+        <!-- Hotel Magnolia -->
+        <div class="hotel-card" data-carousel>
+          <div class="hotel-carousel">
+            <img src="images/hotels/magnolia/couple-3.jpeg" alt="Hotel Magnolia" class="active">
+            <img src="images/hotels/magnolia/family-2.jpeg" alt="Hotel Magnolia">
+            <img src="images/hotels/magnolia/four-bedded-4.jpeg" alt="Hotel Magnolia">
+            <img src="images/hotels/magnolia/view-2.jpeg" alt="Hotel Magnolia">
+          <div class="carousel-btns">
+            <button class="carousel-prev" aria-label="Previous">‹</button>
+            <button class="carousel-next" aria-label="Next">›</button>
+          </div>
+          </div>
+          <div class="hotel-body">
+            <h3>Hotel Magnolia Darjeeling</h3>
+            <p>Warm hospitality with scenic views in Darjeeling.</p>
+          </div>
+          
+        </div>
+
+        <!-- Cloud Heaven Homestay Sittong -->
+        <div class="hotel-card" data-carousel>
+          <div class="hotel-carousel">
+            <img src="images/hotels/sittong/Sittong-1.jpeg" alt="Cloud Heaven Homestay" class="active">
+            <img src="images/hotels/sittong/Sittong-2.jpeg" alt="Cloud Heaven Homestay">
+            <img src="images/hotels/sittong/Sittong-3.jpeg" alt="Cloud Heaven Homestay">
+            <img src="images/hotels/sittong/Sittong-4.jpeg" alt="Cloud Heaven Homestay">
+          <div class="carousel-btns">
+            <button class="carousel-prev" aria-label="Previous">‹</button>
+            <button class="carousel-next" aria-label="Next">›</button>
+          </div>
+          </div>
+          <div class="hotel-body">
+            <h3>Cloud Heaven Homestay Sittong</h3>
+            <p>Peaceful homestay experience in Sittong.</p>
+          </div>
+          
+        </div>
+
+        <!-- Ramdhura Homestay -->
+        <div class="hotel-card" data-carousel>
+          <div class="hotel-carousel">
+            <img src="images/hotels/ramdhura/Ramdhura-1.jpeg" alt="Ramdhura Homestay" class="active">
+            <img src="images/hotels/ramdhura/Ramdhura-2.jpeg" alt="Ramdhura Homestay">
+            <img src="images/hotels/ramdhura/Ramdhura-3.jpeg" alt="Ramdhura Homestay">
+            <img src="images/hotels/ramdhura/Ramdhura-4.jpeg" alt="Ramdhura Homestay">
+          <div class="carousel-btns">
+            <button class="carousel-prev" aria-label="Previous">‹</button>
+            <button class="carousel-next" aria-label="Next">›</button>
+          </div>
+          </div>
+          <div class="hotel-body">
+            <h3>Ramdhura Homestay</h3>
+            <p>Cozy homestay with mountain views at Ramdhura.</p>
+          </div>
+          
+        </div>
+
+        <!-- Lepchajagat Homestay -->
+        <div class="hotel-card" data-carousel>
+          <div class="hotel-carousel">
+            <img src="images/hotels/lepchajagat/Lepchajagat-1.jpg" alt="Lepchajagat Homestay" class="active">
+            <img src="images/hotels/lepchajagat/Lepchajagat-2.jpg" alt="Lepchajagat Homestay">
+            <img src="images/hotels/lepchajagat/Lepchajagat-3.jpg" alt="Lepchajagat Homestay">
+            <img src="images/hotels/lepchajagat/Lepchajagat-4.jpg" alt="Lepchajagat Homestay">
+          <div class="carousel-btns">
+            <button class="carousel-prev" aria-label="Previous">‹</button>
+            <button class="carousel-next" aria-label="Next">›</button>
+          </div>
+          </div>
+          <div class="hotel-body">
+            <h3>Lepchajagat Homestay</h3>
+            <p>Quiet retreat in the forests of Lepchajagat.</p>
+          </div>
+          
+        </div>
+
+        <!-- Tinchuley Homestay -->
+        <div class="hotel-card" data-carousel>
+          <div class="hotel-carousel">
+            <img src="images/hotels/tinchuley/Tinchuley-1.jpeg" alt="Tinchuley Homestay" class="active">
+            <img src="images/hotels/tinchuley/Tinchuley-2.jpeg" alt="Tinchuley Homestay">
+            <img src="images/hotels/tinchuley/Tinchuley-3.jpeg" alt="Tinchuley Homestay">
+            <img src="images/hotels/tinchuley/Tinchuley-4.jpeg" alt="Tinchuley Homestay">
+          <div class="carousel-btns">
+            <button class="carousel-prev" aria-label="Previous">‹</button>
+            <button class="carousel-next" aria-label="Next">›</button>
+          </div>
+          </div>
+          <div class="hotel-body">
+            <h3>Tinchuley Homestay</h3>
+            <p>Beautiful homestay overlooking the hills of Tinchuley.</p>
+          </div>
+          
         </div>
       </div>
     </div>
@@ -326,8 +479,8 @@
       <h2>Ready for a Safe & Scenic Ride?</h2>
       <p>Book in under 60 seconds. Instant WhatsApp confirmation.</p>
       <div class="cta-buttons">
-        <a href="https://wa.me/919733012345?text=Hi%20Darjeeling%20Prime%20Cab!%20I%20want%20to%20book." class="btn btn-whatsapp" target="_blank">💬 WhatsApp Book</a>
-        <a href="tel:+919733012345" class="btn btn-primary">📞 Call +91 97330 12345</a>
+        <a href="https://wa.me/919007656555?text=Hi%20Darjeeling%20Prime%20Cab!%20I%20want%20to%20book." class="btn btn-whatsapp" target="_blank">💬 WhatsApp Book</a>
+        <a href="tel:+919007656555" class="btn btn-primary">📞 Call Now</a>
       </div>
     </div>
   </section>
@@ -336,15 +489,16 @@
   <footer class="footer">
     <div class="footer-grid">
       <div class="footer-brand">
-        <img src="images/logo.jpg" alt="Darjeeling Prime Cab" />
+        <img src="images/logo.png" alt="Darjeeling Prime Cab" />
         <p>Your trusted cab partner in Darjeeling, Kalimpong, Dooars & North Bengal. Safe rides, best prices, always on time.</p>
       </div>
       <div>
         <h4>Quick Links</h4>
         <ul>
           <li><a href="index.html">Home</a></li>
-          <li><a href="fleet.html">Fleet</a></li>
-          <li><a href="services.html">Services</a></li>
+          <li><a href="index.html#fleet">Fleet</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="index.html#hotels">Hotels</a></li>
           <li><a href="about.html">About Us</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
@@ -352,31 +506,36 @@
       <div>
         <h4>Services</h4>
         <ul>
-          <li><a href="services.html">Airport Transfer</a></li>
-          <li><a href="services.html">Local Sightseeing</a></li>
-          <li><a href="services.html">Outstation Trips</a></li>
-          <li><a href="services.html">Corporate Travel</a></li>
+          <li><a href="index.html#services">Airport Transfer</a></li>
+          <li><a href="index.html#services">Local Sightseeing</a></li>
+          <li><a href="index.html#services">Outstation Trips</a></li>
+          <li><a href="index.html#services">Corporate Travel</a></li>
         </ul>
       </div>
-      <div>
+            <div>
         <h4>Contact</h4>
         <ul>
-          <li>📞 +91 97330 12345</li>
-          <li>💬 WhatsApp 24×7</li>
-          <li>✉️ info@darjeelingprimecab.com</li>
+          <li>📞 +91 90076 56555 / +91 99327 00831</li>
+          <li style="display:flex;align-items:center;gap:0.4rem;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="#25D366" width="16" height="16" style="flex-shrink:0;"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            +91 90076 56555
+          </li>
+          <li style="display:flex;align-items:center;gap:0.4rem;">✉️ <span>info@darjeelingprimecab.com</span></li>
           <li>📍 Darjeeling, West Bengal</li>
         </ul>
       </div>
     </div>
     <div class="footer-bottom">
-      <p>© 2026 Darjeeling Prime Cab Services. All rights reserved. | Cheapest & Safest Cabs in North Bengal</p>
+      <p>© 2026 Darjeeling Prime Cab Services. All rights reserved. | Affordable & Safest Cabs in North Bengal</p>
     </div>
   </footer>
 
   <!-- Floating Buttons -->
   <div class="float-btns">
-    <a href="https://wa.me/919733012345" class="float-btn float-whatsapp" target="_blank" title="WhatsApp">💬</a>
-    <a href="tel:+919733012345" class="float-btn float-call" title="Call">📞</a>
+    <a href="https://wa.me/919007656555" class="float-btn float-whatsapp" target="_blank" title="WhatsApp">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+    <a href="tel:+919932700831" class="float-btn float-call" title="Call">📞</a>
   </div>
 
   <script src="js/main.js"></script>

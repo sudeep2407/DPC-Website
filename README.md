@@ -2,6 +2,15 @@
 
 Modern, mobile-first static website for **Darjeeling Prime Cab Services**.
 
+## Color Scheme (Updated)
+Matches the final logo:
+- **Primary Gold**: #FFD700
+- **Accent Red**: #FF0000
+- **Black**: #000000
+- Header, Footer, CTA: Black background with gold accents
+- Buttons: Gold with black text
+- Highlights: Red for prices and call buttons
+
 ## How to Run Locally
 
 ### Option 1 – Simple (recommended)
@@ -27,7 +36,7 @@ npx serve .
 ## Pages Included
 - `index.html` – Homepage with Instant Fare Estimator
 - `fleet.html` – Vehicle fleet
-- `services.html` – All services
+- `services.html` – All services (to be added)
 - `about.html` – About the company
 - `contact.html` – Contact form (opens WhatsApp)
 
@@ -35,9 +44,9 @@ npx serve .
 - Instant fare estimator (demo calculation)
 - WhatsApp & Call booking integration
 - Fully responsive (mobile + desktop)
-- Modern blue + white corporate design
+- Bold black + gold + red design matching the logo
 - Floating WhatsApp / Call buttons
-- Your selected logo used throughout
+- Final logo used throughout
 
 ## Customize Before Going Live
 1. Replace phone number `9733012345` with your real number (search & replace in all files).
@@ -57,7 +66,7 @@ darjeeling-prime-cab/
 ├── css/style.css
 ├── js/main.js
 ├── images/
-│   ├── logo.jpg          (your chosen logo)
+│   ├── logo.png          (final logo)
 │   ├── hero1.jpg
 │   ├── economy.jpg
 │   ├── sedan.jpg
