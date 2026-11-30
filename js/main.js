@@ -41,7 +41,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
       const vehicleNames = {
         economy: 'Hatchback (WagonR / Similar)',
-        sedan: 'Sedan (Dzire / Etios)',
         suv: 'SUV (Innova / Ertiga)',
         sumo: 'Sumo / Bolero',
         tempo: 'Cruiser / Traveller'
